@@ -1,7 +1,7 @@
 **Welcome to the Camper+**
 ---------------------------
 
-*Camper+* is an innovative website that will make the lives of camp administrators easier by providing them with the tools needed to carry out their daily functions. 
+*Camper+* is an innovative website that will make the lives of camp administrators easier by providing them with the tools they need to carry out their daily functions. 
 
 It will also help parents easily keep track of their children's activities at camp, easily connect with their children's counselors, easily receive and provide feedback to the camp and easily obtain, view and sign any needed documents.
 
