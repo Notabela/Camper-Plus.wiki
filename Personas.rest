@@ -40,8 +40,9 @@ Zhirayr Abrahamyan
    :height: 100 px
    :width: 100 px
    :scale: 50 %
-   :alt: Heather
+   :alt: Image of Heather
    :align: left
+
 
 Heather is 35 years old and works as a Summer Camp Manager at YMCA during summers. She has 10 years of experience working in summer camps and 3 years of experience as a manager. Mary Started as a helper for one of the program running in the camp and since that she has been working in many positions in the Summer camp. Heather knows every aspect of the camp very well.
 
