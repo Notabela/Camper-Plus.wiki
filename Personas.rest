@@ -36,15 +36,34 @@ that her kids are in safe hands at all times.
 
 Zhirayr Abrahamyan
 -----------------------
+.. image:: imageofheather.png
+   :height: 100 px
+   :width: 100 px
+   :scale: 50 %
+   :alt: Heather
+   :align: left
 
-Heather Chadwick
-
-manager YMCA summer camp
-
-Heather is 35 years old and works as a Summer Camp Manager during summers. She has 10 years of experience working in summer camps and 3 years of experience as a manager. Mary Started as a helper for one of the program running in the camp and since that she has been working in many positions in the Summer camp. Heather knows every aspect of the camp very well.
+Heather is 35 years old and works as a Summer Camp Manager at YMCA during summers. She has 10 years of experience working in summer camps and 3 years of experience as a manager. Mary Started as a helper for one of the program running in the camp and since that she has been working in many positions in the Summer camp. Heather knows every aspect of the camp very well.
 
 In her job, Heather is responsible for scheduling and implementing all the camp's programs. She has to be in the opening day of the camp to assist Youth staff in setting camp up. Heather has to supervise camp's staff and assign additional duties as needed and also plan and announce daily events for each day. 
 
 Heather is responsible for checking out the conditions of the facilities, report if any repair is needed. Heather has to get number of supplies needed for the camp. She has to order the product which the camp is short of. Heather has to be sure that certain activities are done such as light maintenance, trash pick up, Cleaning of the camp(bathrooms,playgrounds,hallways).
 
 As the number of children has grown in the camp the amount of work for the manager has grown too. Scheduling, submitting forms, requesting orders, filling daily records are very time consuming. During the time when Heather has been working in the campus, the management offered some programs(tools) to overcome specific tasks, but as result she has many tools like that and she has to deal with them individually. 
+
+
+Christopher Kwok
+-----------------
+
+.. image:: imageofhank.png
+   :height: 100 px
+   :width: 100 px
+   :scale: 50 %
+   :alt: Image of Hank
+   :align: left
+
+This is Hank. Hank is a 22 year old Co-Director of the Community Church of Great Neck’s Summer Program. He has had 4 years of administration experience and 1 year of experience Co-Directing with the Summer Program. Hank is known for doing pretty much everything in regards to setting up a Summer Program.
+
+As a administrator, Hank was in charge setting up registration, hiring staff, and setting up various events in the Program such as field trips and talent shows. Hank begins preparing for the Summer Program as early as January. Between a heavy school schedule, leading worship on Sunday’s, Hank must find time in his busy work schedule to plan the church’s Summer Program.
+
+For campers, Hank starts off by creating a Google Form to accept registration of the campers, Halfway through the form, Hank links the waiver consent form and diagnostic exams via Dropbox. The parents must then mail a check along with the consent form and Hank would then email a digital receipt to the parents notifying them that he has received the check. After the campers have been registered, Hank would then individually sort the campers by grade and copy and paste their information onto a template to create their nametag. This process would take 4 hours total for 120 kids.
