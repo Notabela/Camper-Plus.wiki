@@ -2,3 +2,8 @@
 
 .. image:: https://puu.sh/y6dcN/7df298d3cc.png
    :alt: Schedule mockup
+
+**Group Maker Mockup**
+
+.. image:: https://puu.sh/y6e3x/62d45c591c.png
+   :alt: Group maker mockup
