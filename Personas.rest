@@ -56,7 +56,7 @@ As the number of children has grown in the camp the amount of work for the manag
 Christopher Kwok
 -----------------
 
-.. image:: imageofhank.png
+.. image:: https://i.imgur.com/Gx5KNTL.jpg
    :height: 100 px
    :width: 100 px
    :scale: 50 %
