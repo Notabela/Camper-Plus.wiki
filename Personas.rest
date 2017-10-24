@@ -36,7 +36,7 @@ that her kids are in safe hands at all times.
 
 Zhirayr Abrahamyan
 -----------------------
-.. image:: imageofheather.png
+.. image:: https://i.imgur.com/JyKUnNI.jpg
    :height: 100 px
    :width: 100 px
    :scale: 50 %
