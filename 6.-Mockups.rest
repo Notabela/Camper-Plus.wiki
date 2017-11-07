@@ -7,3 +7,12 @@
 
 .. image:: https://puu.sh/y6e3x/62d45c591c.png
    :alt: Group maker mockup
+
+**Registration Page Mockup**
+
+.. image:: https://imgur.com/a/wPXvV
+    :alt: Registration Page Mockup
+
+**Add New Entry Mochup**
+.. image:: https://imgur.com/a/yp91R
+    :alt: New Entry Mockup
