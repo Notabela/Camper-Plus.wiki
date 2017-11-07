@@ -10,8 +10,8 @@
 
 **Registration Page Mockup**
 
-
-   :alt: Registration Page Mockup
+.. image:: https://imgur.com/a/wPXvV.png
+   :alt: Schedule mockup
 
 **Add New Entry Mochup**
 .. image:: https://imgur.com/a/yp91R.png
