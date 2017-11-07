@@ -14,5 +14,5 @@
    :alt: Registration Page mockup
 
 **Add New Entry Mochup**
-.. image::https://i.imgur.com/eqU4gC0.jpg
+.. image:: https://i.imgur.com/eqU4gC0.jpg
    :alt: New Entry Mockup
