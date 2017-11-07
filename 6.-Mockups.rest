@@ -10,7 +10,7 @@
 
 **Registration Page Mockup**
 
-.. image:: https://imgur.com/a/wPXvV.png
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/wPXvV"><a href="//imgur.com/wPXvV"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
    :alt: Registration Page Mockup
 
 **Add New Entry Mochup**
