@@ -17,3 +17,7 @@
 
 .. image:: https://i.imgur.com/eqU4gC0.jpg
    :alt: New Entry Mockup
+
+**People Page Mockup**
+.. image:: https://i.imgur.com/qwepptD.jpg
+   :alt: People Page Mockup
