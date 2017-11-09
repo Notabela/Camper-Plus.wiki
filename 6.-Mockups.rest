@@ -19,5 +19,6 @@
    :alt: New Entry Mockup
 
 **People Page Mockup**
+
 .. image:: https://i.imgur.com/qwepptD.jpg
    :alt: People Page Mockup
