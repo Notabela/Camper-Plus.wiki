@@ -1,24 +1,40 @@
 **Schedule Page Mockup**
 
+*Created by Eric Kobulz*
+
 .. image:: https://puu.sh/y6dcN/7df298d3cc.png
    :alt: Schedule mockup
 
 **Group Maker Mockup**
 
+*Created by Eric Kolbusz*
+
 .. image:: https://puu.sh/y6e3x/62d45c591c.png
    :alt: Group maker mockup
 
+|
+|
 **Registration Page Mockup**
+
+*Created by Chris Kwok*
 
 .. image:: https://i.imgur.com/LLVm5Vc.jpg
    :alt: Registration Page mockup
 
+|
+|
 **Add New Entry Mockup**
+
+*Created by Chris Kwok*
 
 .. image:: https://i.imgur.com/eqU4gC0.jpg
    :alt: New Entry Mockup
 
+|
+|
 **People Page Mockup**
+
+*Created by Daniel Obeng*
 
 .. image:: https://i.imgur.com/qwepptD.jpg
    :alt: People Page Mockup
