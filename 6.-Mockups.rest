@@ -38,3 +38,12 @@
 
 .. image:: https://i.imgur.com/qwepptD.jpg
    :alt: People Page Mockup
+
+|
+|
+**Camper+ Home Page Mockup**
+
+*Created by Daniel Obeng*
+
+.. image:: https://i.imgur.com/oFOFwJ6.png
+   :alt: People Page Mockup
