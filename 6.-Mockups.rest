@@ -55,4 +55,13 @@
 *Created by Daniel Obeng*
 
 .. image:: https://i.imgur.com/aKqeNKy.png
-   :alt: People Page Mockup
+   :alt: Enroll Page Mockup
+
+|
+|
+**Camper+ Parents Add New Camper Page Mockup**
+
+*Created by Daniel Obeng*
+
+.. image:: https://i.imgur.com/pWx6fVc.png
+   :alt: New Camper Page Mockup
