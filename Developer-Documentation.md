@@ -1,1 +1,1 @@
-[Link to Documentation](notabela.github.io/Camper-Plus/)
+[Link to Documentation](https://notabela.github.io/Camper-Plus/)
